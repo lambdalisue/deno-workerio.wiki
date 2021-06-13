@@ -1,3 +1,77 @@
+## v1.3
+
+```
+===========================================================
+Transfer: 1 MiB
+N:        5 times
+===========================================================
+Relaxing 1 sec ...
+Start benchmark
+1 Reader: 9 [ms] Writer: 1 [ms]
+2 Reader: 7 [ms] Writer: 0 [ms]
+3 Reader: 6 [ms] Writer: 1 [ms]
+4 Reader: 7 [ms] Writer: 0 [ms]
+5 Reader: 7 [ms] Writer: 1 [ms]
+===========================================================
+Reader: Avg. 7.2000 msec (1165.1 Mbps)
+Writer: Avg. 0.60000 msec (13981 Mbps)
+===========================================================
+```
+
+```
+===========================================================
+Transfer: 4 MiB
+N:        5 times
+===========================================================
+Relaxing 1 sec ...
+Start benchmark
+1 Reader: 29 [ms] Writer: 2 [ms]
+2 Reader: 25 [ms] Writer: 2 [ms]
+3 Reader: 27 [ms] Writer: 3 [ms]
+4 Reader: 20 [ms] Writer: 2 [ms]
+5 Reader: 23 [ms] Writer: 3 [ms]
+===========================================================
+Reader: Avg. 24.800 msec (1353.0 Mbps)
+Writer: Avg. 2.4000 msec (13981 Mbps)
+===========================================================
+```
+
+```
+===========================================================
+Transfer: 8 MiB
+N:        5 times
+===========================================================
+Relaxing 1 sec ...
+Start benchmark
+1 Reader: 56 [ms] Writer: 7 [ms]
+2 Reader: 48 [ms] Writer: 1 [ms]
+3 Reader: 39 [ms] Writer: 1 [ms]
+4 Reader: 40 [ms] Writer: 1 [ms]
+5 Reader: 36 [ms] Writer: 1 [ms]
+===========================================================
+Reader: Avg. 43.800 msec (1532.2 Mbps)
+Writer: Avg. 2.2000 msec (30504 Mbps)
+===========================================================
+```
+
+```
+===========================================================
+Transfer: 16 MiB
+N:        5 times
+===========================================================
+Relaxing 1 sec ...
+Start benchmark
+1 Reader: 101 [ms] Writer: 14 [ms]
+2 Reader: 96 [ms] Writer: 8 [ms]
+3 Reader: 70 [ms] Writer: 3 [ms]
+4 Reader: 74 [ms] Writer: 2 [ms]
+5 Reader: 64 [ms] Writer: 2 [ms]
+===========================================================
+Reader: Avg. 81.000 msec (1657.0 Mbps)
+Writer: Avg. 5.8000 msec (23141 Mbps)
+===========================================================
+```
+
 ## v1.2
 
 ```
